@@ -6,7 +6,7 @@
 Here are some of the projects I've worked on. Note: all stats (stars, forks, downloads) are fetched using github API at generation time and require periodic regeneration to stay current.
 
 **Number of repositories:** 60<br>
-**Generated on:** Sun, 29 Nov 2026 16:48:27 EST<br>
+**Generated on:** Sun, 29 Nov 2026 17:48:44 EST<br>
 **Generated with:** [github-profilegen-go](https://github.com/muquit/github-profilegen-go) v1.0.7
 
 
@@ -16,7 +16,7 @@ Here are some of the projects I've worked on. Note: all stats (stars, forks, dow
 <p>mailsend-go is a cross-platform  command line tool to send mail via SMTP protocol</p>
 
 <p style="font-size: 0.9em;">
-<b>Language:</b> Go &nbsp;|&nbsp; <b>Stars:</b> 197 &nbsp;|&nbsp; <b>Forks:</b> 20 &nbsp;|&nbsp; <b>Downloads:</b> 71,981
+<b>Language:</b> Go &nbsp;|&nbsp; <b>Stars:</b> 197 &nbsp;|&nbsp; <b>Forks:</b> 20 &nbsp;|&nbsp; <b>Downloads:</b> 71,982
   <br>
   <small><b>Created</b>: Jan 26, 2019 | <b>Updated</b>: Nov 25, 2026 | <b>Pushed</b>: Nov 01, 2026</small>
 </p>
@@ -184,7 +184,7 @@ Here are some of the projects I've worked on. Note: all stats (stars, forks, dow
 <p>A cross-platform tool to test and verify SSL/TLS connections</p>
 
 <p style="font-size: 0.9em;">
-<b>Language:</b> Go &nbsp;|&nbsp; <b>Stars:</b> 0 &nbsp;|&nbsp; <b>Forks:</b> 1 &nbsp;|&nbsp; <b>Downloads:</b> 114
+<b>Language:</b> Go &nbsp;|&nbsp; <b>Stars:</b> 0 &nbsp;|&nbsp; <b>Forks:</b> 1 &nbsp;|&nbsp; <b>Downloads:</b> 115
   <br>
   <small><b>Created</b>: Sep 26, 2025 | <b>Updated</b>: Nov 01, 2026 | <b>Pushed</b>: Nov 01, 2026</small>
 </p>
@@ -212,7 +212,7 @@ Here are some of the projects I've worked on. Note: all stats (stars, forks, dow
 <p>Pronounceable password generator - Go library with CLI and WASM web GUI</p>
 
 <p style="font-size: 0.9em;">
-<b>Language:</b> Go &nbsp;|&nbsp; <b>Stars:</b> 0 &nbsp;|&nbsp; <b>Forks:</b> 0 &nbsp;|&nbsp; <b>Downloads:</b> 8
+<b>Language:</b> Go &nbsp;|&nbsp; <b>Stars:</b> 0 &nbsp;|&nbsp; <b>Forks:</b> 0 &nbsp;|&nbsp; <b>Downloads:</b> 9
   <br>
   <small><b>Created</b>: Nov 25, 2025 | <b>Updated</b>: Jun 04, 2026 | <b>Pushed</b>: Jun 04, 2026</small>
 </p>
@@ -240,7 +240,7 @@ Here are some of the projects I've worked on. Note: all stats (stars, forks, dow
 <p>A go program to cross compile go programs for various platforms with ease and also create releases to github</p>
 
 <p style="font-size: 0.9em;">
-<b>Language:</b> Go &nbsp;|&nbsp; <b>Stars:</b> 0 &nbsp;|&nbsp; <b>Forks:</b> 0 &nbsp;|&nbsp; <b>Downloads:</b> 162
+<b>Language:</b> Go &nbsp;|&nbsp; <b>Stars:</b> 0 &nbsp;|&nbsp; <b>Forks:</b> 0 &nbsp;|&nbsp; <b>Downloads:</b> 163
   <br>
   <small><b>Created</b>: Mar 26, 2025 | <b>Updated</b>: Aug 27, 2026 | <b>Pushed</b>: Aug 27, 2026</small>
 </p>
@@ -254,7 +254,7 @@ Here are some of the projects I've worked on. Note: all stats (stars, forks, dow
 <p>A simple multi-platform tool to generate clean, minimal GitHub profile README.md</p>
 
 <p style="font-size: 0.9em;">
-<b>Language:</b> Go &nbsp;|&nbsp; <b>Stars:</b> 0 &nbsp;|&nbsp; <b>Forks:</b> 0 &nbsp;|&nbsp; <b>Downloads:</b> 81
+<b>Language:</b> Go &nbsp;|&nbsp; <b>Stars:</b> 0 &nbsp;|&nbsp; <b>Forks:</b> 0 &nbsp;|&nbsp; <b>Downloads:</b> 82
   <br>
   <small><b>Created</b>: Apr 01, 2025 | <b>Updated</b>: Jul 29, 2026 | <b>Pushed</b>: Jul 29, 2026</small>
 </p>
@@ -576,7 +576,7 @@ Here are some of the projects I've worked on. Note: all stats (stars, forks, dow
 <p>Demo project for go-xbuild-go v1.0.5+ multi-binary builds with CLI and server examples</p>
 
 <p style="font-size: 0.9em;">
-<b>Language:</b> Go &nbsp;|&nbsp; <b>Stars:</b> 0 &nbsp;|&nbsp; <b>Forks:</b> 0 &nbsp;|&nbsp; <b>Downloads:</b> 54
+<b>Language:</b> Go &nbsp;|&nbsp; <b>Stars:</b> 0 &nbsp;|&nbsp; <b>Forks:</b> 0 &nbsp;|&nbsp; <b>Downloads:</b> 55
   <br>
   <small><b>Created</b>: Jun 22, 2025 | <b>Updated</b>: Jun 22, 2025 | <b>Pushed</b>: Jun 22, 2025</small>
 </p>
@@ -862,4 +862,4 @@ Here are some of the projects I've worked on. Note: all stats (stars, forks, dow
 
 
 ---
-<p align="right"><small><i>Generated on Sun, 29 Nov 2026 16:48:27 EST</p>
+<p align="right"><small><i>Generated on Sun, 29 Nov 2026 17:48:44 EST</p>
