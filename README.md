@@ -6,8 +6,8 @@
 Here are some of the projects I've worked on. Note: all stats (stars, forks, downloads) are fetched using github API at generation time and require periodic regeneration to stay current.
 
 **Number of repositories:** 60<br>
-**Generated on:** Tue, 01 Dec 2026 20:22:22 EST<br>
-**Generated with:** [github-profilegen-go](https://github.com/muquit/github-profilegen-go) v1.0.7
+**Generated on:** Tue, 01 Dec 2026 21:13:56 EST<br>
+**Generated with:** [github-profilegen-go](https://github.com/muquit/github-profilegen-go) v1.0.8
 
 
 
@@ -32,7 +32,7 @@ Here are some of the projects I've worked on. Note: all stats (stars, forks, dow
 <p style="font-size: 0.9em;">
 <b>Language:</b> C &nbsp;|&nbsp; <b>Stars:</b> 303 &nbsp;|&nbsp; <b>Forks:</b> 70 &nbsp;|&nbsp; <b>Downloads:</b> 78,059
   <br>
-  <small><b>Created</b>: Jan 12, 2014 | <b>Updated</b>: Nov 30, 2026 | <b>Pushed</b>: Nov 30, 2026</small>
+  <small><b>Created</b>: Mar 23, 2001 | <b>Updated</b>: Nov 30, 2026 | <b>Pushed</b>: Nov 30, 2026</small>
 </p>
 
 
@@ -862,4 +862,4 @@ Here are some of the projects I've worked on. Note: all stats (stars, forks, dow
 
 
 ---
-<p align="right"><small><i>Generated on Tue, 01 Dec 2026 20:22:22 EST</p>
+<p align="right"><small><i>Generated on Tue, 01 Dec 2026 21:13:56 EST</p>

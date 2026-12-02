@@ -1,0 +1,2 @@
+# Format: repository_name|original_creation_date (YYYY-MM-DD)
+mailsend|2001-03-23

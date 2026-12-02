@@ -13,7 +13,8 @@ all: check_github_token
 		-exclude exclude.txt \
 		-priority priority.txt \
 		-contact contact.txt \
-		-ai-credits ai-credits.txt
+		-ai-credits ai-credits.txt \
+		-created-dates created-dates.txt
 
 
 # check if GITHUB_TOKEN is set and valid, fail the build otherwise
