@@ -6,7 +6,7 @@
 Here are some of the projects I've worked on. Note: all stats (stars, forks, downloads) are fetched using github API at generation time and require periodic regeneration to stay current.
 
 **Number of repositories:** 60<br>
-**Generated on:** Fri, 04 Dec 2026 10:03:17 EST<br>
+**Generated on:** Fri, 04 Dec 2026 11:03:39 EST<br>
 **Generated with:** [github-profilegen-go](https://github.com/muquit/github-profilegen-go) v1.0.8
 
 
@@ -16,7 +16,7 @@ Here are some of the projects I've worked on. Note: all stats (stars, forks, dow
 <p>mailsend-go is a cross-platform  command line tool to send mail via SMTP protocol</p>
 
 <p style="font-size: 0.9em;">
-<b>Language:</b> Go &nbsp;|&nbsp; <b>Stars:</b> 196 &nbsp;|&nbsp; <b>Forks:</b> 20 &nbsp;|&nbsp; <b>Downloads:</b> 72,308
+<b>Language:</b> Go &nbsp;|&nbsp; <b>Stars:</b> 196 &nbsp;|&nbsp; <b>Forks:</b> 20 &nbsp;|&nbsp; <b>Downloads:</b> 72,311
   <br>
   <small><b>Created</b>: Aug 18, 2018 | <b>Updated</b>: Dec 03, 2026 | <b>Pushed</b>: Nov 01, 2026</small>
 </p>
@@ -240,7 +240,7 @@ Here are some of the projects I've worked on. Note: all stats (stars, forks, dow
 <p>A go program to cross compile go programs for various platforms with ease and also create releases to github</p>
 
 <p style="font-size: 0.9em;">
-<b>Language:</b> Go &nbsp;|&nbsp; <b>Stars:</b> 0 &nbsp;|&nbsp; <b>Forks:</b> 0 &nbsp;|&nbsp; <b>Downloads:</b> 167
+<b>Language:</b> Go &nbsp;|&nbsp; <b>Stars:</b> 0 &nbsp;|&nbsp; <b>Forks:</b> 0 &nbsp;|&nbsp; <b>Downloads:</b> 168
   <br>
   <small><b>Created</b>: Mar 26, 2025 | <b>Updated</b>: Aug 27, 2026 | <b>Pushed</b>: Aug 27, 2026</small>
 </p>
@@ -862,4 +862,4 @@ Here are some of the projects I've worked on. Note: all stats (stars, forks, dow
 
 
 ---
-<p align="right"><small><i>Generated on Fri, 04 Dec 2026 10:03:17 EST</p>
+<p align="right"><small><i>Generated on Fri, 04 Dec 2026 11:03:39 EST</p>
