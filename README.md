@@ -6,7 +6,7 @@
 Here are some of the projects I've worked on. Note: all stats (stars, forks, downloads) are fetched using github API at generation time and require periodic regeneration to stay current.
 
 **Number of repositories:** 60<br>
-**Generated on:** Sat, 12 Dec 2026 19:10:13 EST<br>
+**Generated on:** Sat, 12 Dec 2026 20:10:31 EST<br>
 **Generated with:** [github-profilegen-go](https://github.com/muquit/github-profilegen-go) v1.0.8
 
 
@@ -16,7 +16,7 @@ Here are some of the projects I've worked on. Note: all stats (stars, forks, dow
 <p>mailsend-go is a cross-platform  command line tool to send mail via SMTP protocol</p>
 
 <p style="font-size: 0.9em;">
-<b>Language:</b> Go &nbsp;|&nbsp; <b>Stars:</b> 197 &nbsp;|&nbsp; <b>Forks:</b> 20 &nbsp;|&nbsp; <b>Downloads:</b> 73,135
+<b>Language:</b> Go &nbsp;|&nbsp; <b>Stars:</b> 197 &nbsp;|&nbsp; <b>Forks:</b> 20 &nbsp;|&nbsp; <b>Downloads:</b> 73,138
   <br>
   <small><b>Created</b>: Aug 18, 2018 | <b>Updated</b>: Dec 10, 2026 | <b>Pushed</b>: Dec 11, 2026</small>
 </p>
@@ -431,6 +431,20 @@ Here are some of the projects I've worked on. Note: all stats (stars, forks, dow
 
 <hr>
 
+<h3>• <a href="https://github.com/muquit/githubdownloadcount-go" target="_blank" rel="noopener noreferrer">githubdownloadcount-go</a></h3>
+
+<p>A simple tool to display download counts for GitHub release assets</p>
+
+<p style="font-size: 0.9em;">
+<b>Language:</b> Go &nbsp;|&nbsp; <b>Stars:</b> 0 &nbsp;|&nbsp; <b>Forks:</b> 0 &nbsp;|&nbsp; <b>Downloads:</b> 23
+  <br>
+  <small><b>Created</b>: Mar 22, 2025 | <b>Updated</b>: Mar 28, 2025 | <b>Pushed</b>: Dec 13, 2026</small>
+</p>
+
+
+
+<hr>
+
 <h3>• <a href="https://github.com/muquit/winget-pkgs" target="_blank" rel="noopener noreferrer">winget-pkgs</a></h3>
 
 <p>The Microsoft community Windows Package Manager manifest repository</p>
@@ -621,20 +635,6 @@ Here are some of the projects I've worked on. Note: all stats (stars, forks, dow
 <b>Language:</b> Shell &nbsp;|&nbsp; <b>Stars:</b> 1 &nbsp;|&nbsp; <b>Forks:</b> 0
   <br>
   <small><b>Created</b>: Feb 17, 2025 | <b>Updated</b>: Apr 01, 2026 | <b>Pushed</b>: Apr 10, 2025</small>
-</p>
-
-
-
-<hr>
-
-<h3>• <a href="https://github.com/muquit/githubdownloadcount-go" target="_blank" rel="noopener noreferrer">githubdownloadcount-go</a></h3>
-
-<p>A simple tool to display download counts for GitHub release assets</p>
-
-<p style="font-size: 0.9em;">
-<b>Language:</b> Go &nbsp;|&nbsp; <b>Stars:</b> 0 &nbsp;|&nbsp; <b>Forks:</b> 0 &nbsp;|&nbsp; <b>Downloads:</b> 23
-  <br>
-  <small><b>Created</b>: Mar 22, 2025 | <b>Updated</b>: Mar 28, 2025 | <b>Pushed</b>: Mar 28, 2025</small>
 </p>
 
 
@@ -862,4 +862,4 @@ Here are some of the projects I've worked on. Note: all stats (stars, forks, dow
 
 
 ---
-<p align="right"><small><i>Generated on Sat, 12 Dec 2026 19:10:13 EST</p>
+<p align="right"><small><i>Generated on Sat, 12 Dec 2026 20:10:31 EST</p>
