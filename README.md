@@ -6,8 +6,19 @@
 Here are some of the projects I've worked on. Note: all stats (stars, forks, downloads) are fetched using github API at generation time and require periodic regeneration to stay current.
 
 **Number of repositories:** 60<br>
-**Generated on:** Sat, 12 Dec 2026 20:23:17 EST<br>
-**Generated with:** [github-profilegen-go](https://github.com/muquit/github-profilegen-go) v1.0.8
+**Generated on:** Sat, 12 Dec 2026 21:18:00 EST<br>
+**Generated with:** [github-profilegen-go](https://github.com/muquit/github-profilegen-go) v1.0.9
+
+
+### Recently updated (last 30 days)
+
+
+- <a href="https://github.com/muquit/githubdownloadcount-go" target="_blank" rel="noopener noreferrer"><b>githubdownloadcount-go</b></a> (Dec 13, 2026): A simple tool to display download counts for GitHub release assets
+- <a href="https://github.com/muquit/mailsend-go" target="_blank" rel="noopener noreferrer"><b>mailsend-go</b></a> (Dec 11, 2026): mailsend-go is a cross-platform  command line tool to send mail via SMTP protocol
+- <a href="https://github.com/muquit/homebrew-formulae" target="_blank" rel="noopener noreferrer"><b>homebrew-formulae</b></a> (Dec 11, 2026): Repo for Homebrew formulae
+- <a href="https://github.com/muquit/locate-cc" target="_blank" rel="noopener noreferrer"><b>locate-cc</b></a> (Dec 02, 2026): A bash script to find the iTerm2 tab running a Claude Code session on a Mac
+- <a href="https://github.com/muquit/mailsend" target="_blank" rel="noopener noreferrer"><b>mailsend</b></a> (Nov 30, 2026): A program to send mail via SMTP from command line
+
 
 
 
@@ -30,7 +41,7 @@ Here are some of the projects I've worked on. Note: all stats (stars, forks, dow
 <p>A program to send mail via SMTP from command line</p>
 
 <p style="font-size: 0.9em;">
-<b>Language:</b> C &nbsp;|&nbsp; <b>Stars:</b> 303 &nbsp;|&nbsp; <b>Forks:</b> 70 &nbsp;|&nbsp; <b>Downloads:</b> 78,126
+<b>Language:</b> C &nbsp;|&nbsp; <b>Stars:</b> 303 &nbsp;|&nbsp; <b>Forks:</b> 70 &nbsp;|&nbsp; <b>Downloads:</b> 78,127
   <br>
   <small><b>Created</b>: Mar 23, 2001 | <b>Updated</b>: Nov 30, 2026 | <b>Pushed</b>: Nov 30, 2026</small>
 </p>
@@ -436,7 +447,7 @@ Here are some of the projects I've worked on. Note: all stats (stars, forks, dow
 <p>A simple tool to display download counts for GitHub release assets</p>
 
 <p style="font-size: 0.9em;">
-<b>Language:</b> Go &nbsp;|&nbsp; <b>Stars:</b> 0 &nbsp;|&nbsp; <b>Forks:</b> 0 &nbsp;|&nbsp; <b>Downloads:</b> 23
+<b>Language:</b> Go &nbsp;|&nbsp; <b>Stars:</b> 0 &nbsp;|&nbsp; <b>Forks:</b> 0 &nbsp;|&nbsp; <b>Downloads:</b> 43
   <br>
   <small><b>Created</b>: Mar 22, 2025 | <b>Updated</b>: Mar 28, 2025 | <b>Pushed</b>: Dec 13, 2026</small>
 </p>
@@ -862,4 +873,4 @@ Here are some of the projects I've worked on. Note: all stats (stars, forks, dow
 
 
 ---
-<p align="right"><small><i>Generated on Sat, 12 Dec 2026 20:23:17 EST</p>
+<p align="right"><small><i>Generated on Sat, 12 Dec 2026 21:18:00 EST</p>
