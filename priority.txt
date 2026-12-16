@@ -11,7 +11,9 @@ locate-cc
 iphone-frameit
 windows11-for-unix-users
 twofa-rescue
+pqc-probe
 markdown-serve
+githubdownloadcount-go
 pingcheck
 NotarizeMacApp
 multiple-github-accounts

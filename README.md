@@ -6,7 +6,7 @@
 Here are some of the projects I've worked on. Note: all stats (stars, forks, downloads) are fetched using github API at generation time and require periodic regeneration to stay current.
 
 **Number of repositories:** 61<br>
-**Generated on:** Tue, 15 Dec 2026 19:46:42 EST<br>
+**Generated on:** Tue, 15 Dec 2026 20:38:55 EST<br>
 **Generated with:** [github-profilegen-go](https://github.com/muquit/github-profilegen-go) v1.0.9
 
 
@@ -27,7 +27,7 @@ Here are some of the projects I've worked on. Note: all stats (stars, forks, dow
 <p>mailsend-go is a cross-platform  command line tool to send mail via SMTP protocol</p>
 
 <p style="font-size: 0.9em;">
-<b>Language:</b> Go &nbsp;|&nbsp; <b>Stars:</b> 197 &nbsp;|&nbsp; <b>Forks:</b> 20 &nbsp;|&nbsp; <b>Downloads:</b> 73,580
+<b>Language:</b> Go &nbsp;|&nbsp; <b>Stars:</b> 197 &nbsp;|&nbsp; <b>Forks:</b> 20 &nbsp;|&nbsp; <b>Downloads:</b> 73,598
   <br>
   <small><b>Created</b>: Aug 18, 2018 | <b>Updated</b>: Dec 10, 2026 | <b>Pushed</b>: Dec 11, 2026</small>
 </p>
@@ -120,6 +120,20 @@ Here are some of the projects I've worked on. Note: all stats (stars, forks, dow
 
 <hr>
 
+<h3>• <a href="https://github.com/muquit/pqc-probe" target="_blank" rel="noopener noreferrer">pqc-probe</a></h3>
+
+<p>A cross-platform tool (CLI and Web) to check if a TLS server supports post-quantum key exchange</p>
+
+<p style="font-size: 0.9em;">
+<b>Language:</b> Go &nbsp;|&nbsp; <b>Stars:</b> 0 &nbsp;|&nbsp; <b>Forks:</b> 0 &nbsp;|&nbsp; <b>Downloads:</b> 3
+  <br>
+  <small><b>Created</b>: Dec 07, 2026 | <b>Updated</b>: Dec 15, 2026 | <b>Pushed</b>: Dec 15, 2026</small>
+</p>
+
+
+
+<hr>
+
 <h3>• <a href="https://github.com/muquit/markdown-serve" target="_blank" rel="noopener noreferrer">markdown-serve</a><a href="#"><img src="ai_assisted.svg" alt="Claude AI Assisted" title="Claude AI Assisted" width="96" height="31" style="vertical-align: middle; margin-left: 5px;"></a></h3>
 
 <p>A cross-platform command-line web server to browse Markdown files as HTML with auto refresh</p>
@@ -128,6 +142,20 @@ Here are some of the projects I've worked on. Note: all stats (stars, forks, dow
 <b>Language:</b> Go &nbsp;|&nbsp; <b>Stars:</b> 3 &nbsp;|&nbsp; <b>Forks:</b> 1 &nbsp;|&nbsp; <b>Downloads:</b> 80
   <br>
   <small><b>Created</b>: Jun 17, 2026 | <b>Updated</b>: Dec 13, 2026 | <b>Pushed</b>: Sep 01, 2026</small>
+</p>
+
+
+
+<hr>
+
+<h3>• <a href="https://github.com/muquit/githubdownloadcount-go" target="_blank" rel="noopener noreferrer">githubdownloadcount-go</a></h3>
+
+<p>A simple tool to display download counts for GitHub release assets</p>
+
+<p style="font-size: 0.9em;">
+<b>Language:</b> Go &nbsp;|&nbsp; <b>Stars:</b> 0 &nbsp;|&nbsp; <b>Forks:</b> 0 &nbsp;|&nbsp; <b>Downloads:</b> 43
+  <br>
+  <small><b>Created</b>: Mar 22, 2025 | <b>Updated</b>: Mar 28, 2025 | <b>Pushed</b>: Dec 13, 2026</small>
 </p>
 
 
@@ -436,34 +464,6 @@ Here are some of the projects I've worked on. Note: all stats (stars, forks, dow
 <b>Language:</b> Python &nbsp;|&nbsp; <b>Stars:</b> 13 &nbsp;|&nbsp; <b>Forks:</b> 1 &nbsp;|&nbsp; <b>Downloads:</b> 433
   <br>
   <small><b>Created</b>: Feb 28, 2025 | <b>Updated</b>: Feb 28, 2026 | <b>Pushed</b>: May 12, 2025</small>
-</p>
-
-
-
-<hr>
-
-<h3>• <a href="https://github.com/muquit/pqc-probe" target="_blank" rel="noopener noreferrer">pqc-probe</a></h3>
-
-<p>A cross-platform tool (CLI and Web) to check if a TLS server supports post-quantum key exchange</p>
-
-<p style="font-size: 0.9em;">
-<b>Language:</b> Go &nbsp;|&nbsp; <b>Stars:</b> 0 &nbsp;|&nbsp; <b>Forks:</b> 0 &nbsp;|&nbsp; <b>Downloads:</b> 3
-  <br>
-  <small><b>Created</b>: Dec 07, 2026 | <b>Updated</b>: Dec 15, 2026 | <b>Pushed</b>: Dec 15, 2026</small>
-</p>
-
-
-
-<hr>
-
-<h3>• <a href="https://github.com/muquit/githubdownloadcount-go" target="_blank" rel="noopener noreferrer">githubdownloadcount-go</a></h3>
-
-<p>A simple tool to display download counts for GitHub release assets</p>
-
-<p style="font-size: 0.9em;">
-<b>Language:</b> Go &nbsp;|&nbsp; <b>Stars:</b> 0 &nbsp;|&nbsp; <b>Forks:</b> 0 &nbsp;|&nbsp; <b>Downloads:</b> 43
-  <br>
-  <small><b>Created</b>: Mar 22, 2025 | <b>Updated</b>: Mar 28, 2025 | <b>Pushed</b>: Dec 13, 2026</small>
 </p>
 
 
@@ -887,4 +887,4 @@ Here are some of the projects I've worked on. Note: all stats (stars, forks, dow
 
 
 ---
-<p align="right"><small><i>Generated on Tue, 15 Dec 2026 19:46:42 EST</p>
+<p align="right"><small><i>Generated on Tue, 15 Dec 2026 20:38:55 EST</p>
