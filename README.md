@@ -6,7 +6,7 @@
 Here are some of the projects I've worked on. Note: all stats (stars, forks, downloads) are fetched using github API at generation time and require periodic regeneration to stay current.
 
 **Number of repositories:** 61<br>
-**Generated on:** Thu, 17 Dec 2026 19:55:51 EST<br>
+**Generated on:** Thu, 17 Dec 2026 20:39:54 EST<br>
 **Generated with:** [github-profilegen-go](https://github.com/muquit/github-profilegen-go) v1.0.9
 
 
@@ -120,7 +120,7 @@ Here are some of the projects I've worked on. Note: all stats (stars, forks, dow
 
 <hr>
 
-<h3>• <a href="https://github.com/muquit/pqc-probe" target="_blank" rel="noopener noreferrer">pqc-probe</a></h3>
+<h3>• <a href="https://github.com/muquit/pqc-probe" target="_blank" rel="noopener noreferrer">pqc-probe</a><a href="#"><img src="ai_assisted.svg" alt="Claude AI Assisted" title="Claude AI Assisted" width="96" height="31" style="vertical-align: middle; margin-left: 5px;"></a></h3>
 
 <p>A cross-platform tool (CLI and Web) to check if a TLS server supports post-quantum key exchange</p>
 
@@ -148,7 +148,7 @@ Here are some of the projects I've worked on. Note: all stats (stars, forks, dow
 
 <hr>
 
-<h3>• <a href="https://github.com/muquit/githubdownloadcount-go" target="_blank" rel="noopener noreferrer">githubdownloadcount-go</a></h3>
+<h3>• <a href="https://github.com/muquit/githubdownloadcount-go" target="_blank" rel="noopener noreferrer">githubdownloadcount-go</a><a href="#"><img src="ai_assisted.svg" alt="Claude AI Assisted" title="Claude AI Assisted" width="96" height="31" style="vertical-align: middle; margin-left: 5px;"></a></h3>
 
 <p>A simple tool to display download counts for GitHub release assets</p>
 
@@ -887,4 +887,4 @@ Here are some of the projects I've worked on. Note: all stats (stars, forks, dow
 
 
 ---
-<p align="right"><small><i>Generated on Thu, 17 Dec 2026 19:55:51 EST</p>
+<p align="right"><small><i>Generated on Thu, 17 Dec 2026 20:39:54 EST</p>
