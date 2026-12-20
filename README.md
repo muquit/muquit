@@ -6,7 +6,7 @@
 Here are some of the projects I've worked on. Note: all stats (stars, forks, downloads) are fetched using github API at generation time and require periodic regeneration to stay current.
 
 **Number of repositories:** 61<br>
-**Generated on:** Sat, 19 Dec 2026 20:02:24 EST<br>
+**Generated on:** Sat, 19 Dec 2026 21:02:46 EST<br>
 **Generated with:** [github-profilegen-go](https://github.com/muquit/github-profilegen-go) v1.0.9
 
 
@@ -27,7 +27,7 @@ Here are some of the projects I've worked on. Note: all stats (stars, forks, dow
 <p>mailsend-go is a cross-platform  command line tool to send mail via SMTP protocol</p>
 
 <p style="font-size: 0.9em;">
-<b>Language:</b> Go &nbsp;|&nbsp; <b>Stars:</b> 197 &nbsp;|&nbsp; <b>Forks:</b> 20 &nbsp;|&nbsp; <b>Downloads:</b> 74,002
+<b>Language:</b> Go &nbsp;|&nbsp; <b>Stars:</b> 197 &nbsp;|&nbsp; <b>Forks:</b> 20 &nbsp;|&nbsp; <b>Downloads:</b> 74,007
   <br>
   <small><b>Created</b>: Aug 18, 2018 | <b>Updated</b>: Dec 16, 2026 | <b>Pushed</b>: Dec 11, 2026</small>
 </p>
@@ -41,7 +41,7 @@ Here are some of the projects I've worked on. Note: all stats (stars, forks, dow
 <p>A program to send mail via SMTP from command line</p>
 
 <p style="font-size: 0.9em;">
-<b>Language:</b> C &nbsp;|&nbsp; <b>Stars:</b> 303 &nbsp;|&nbsp; <b>Forks:</b> 69 &nbsp;|&nbsp; <b>Downloads:</b> 78,180
+<b>Language:</b> C &nbsp;|&nbsp; <b>Stars:</b> 303 &nbsp;|&nbsp; <b>Forks:</b> 69 &nbsp;|&nbsp; <b>Downloads:</b> 78,181
   <br>
   <small><b>Created</b>: Mar 23, 2001 | <b>Updated</b>: Nov 30, 2026 | <b>Pushed</b>: Nov 30, 2026</small>
 </p>
@@ -139,7 +139,7 @@ Here are some of the projects I've worked on. Note: all stats (stars, forks, dow
 <p>A cross-platform command-line web server to browse Markdown files as HTML with auto refresh</p>
 
 <p style="font-size: 0.9em;">
-<b>Language:</b> Go &nbsp;|&nbsp; <b>Stars:</b> 3 &nbsp;|&nbsp; <b>Forks:</b> 1 &nbsp;|&nbsp; <b>Downloads:</b> 152
+<b>Language:</b> Go &nbsp;|&nbsp; <b>Stars:</b> 3 &nbsp;|&nbsp; <b>Forks:</b> 1 &nbsp;|&nbsp; <b>Downloads:</b> 162
   <br>
   <small><b>Created</b>: Jun 17, 2026 | <b>Updated</b>: Dec 13, 2026 | <b>Pushed</b>: Dec 20, 2026</small>
 </p>
@@ -887,4 +887,4 @@ Here are some of the projects I've worked on. Note: all stats (stars, forks, dow
 
 
 ---
-<p align="right"><small><i>Generated on Sat, 19 Dec 2026 20:02:24 EST</p>
+<p align="right"><small><i>Generated on Sat, 19 Dec 2026 21:02:46 EST</p>
