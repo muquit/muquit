@@ -6,18 +6,18 @@
 Here are some of the projects I've worked on. Note: all stats (stars, forks, downloads) are fetched using github API at generation time and require periodic regeneration to stay current.
 
 **Number of repositories:** 61<br>
-**Generated on:** Mon, 21 Dec 2026 20:17:18 EST<br>
+**Generated on:** Mon, 21 Dec 2026 20:29:28 EST<br>
 **Generated with:** [github-profilegen-go](https://github.com/muquit/github-profilegen-go) v1.0.9
 
 
 ### Recently updated (last 30 days)
 
 
+- <a href="https://github.com/muquit/libsodium-jna" target="_blank" rel="noopener noreferrer"><b>libsodium-jna</b></a> (Dec 22, 2026): libsodium-jna is a java library that binds to libsodium C crypto APIs with Java Native Access (JNA)
 - <a href="https://github.com/muquit/markdown-serve" target="_blank" rel="noopener noreferrer"><b>markdown-serve</b></a> (Dec 20, 2026): A cross-platform command-line web server to browse Markdown files as HTML with auto refresh
 - <a href="https://github.com/muquit/pqc-probe" target="_blank" rel="noopener noreferrer"><b>pqc-probe</b></a> (Dec 15, 2026): A cross-platform tool (CLI and Web) to check if a TLS server supports post-quantum key exchange
 - <a href="https://github.com/muquit/githubdownloadcount-go" target="_blank" rel="noopener noreferrer"><b>githubdownloadcount-go</b></a> (Dec 13, 2026): A simple tool to display download counts for GitHub release assets
 - <a href="https://github.com/muquit/mailsend-go" target="_blank" rel="noopener noreferrer"><b>mailsend-go</b></a> (Dec 11, 2026): mailsend-go is a cross-platform  command line tool to send mail via SMTP protocol
-- <a href="https://github.com/muquit/homebrew-formulae" target="_blank" rel="noopener noreferrer"><b>homebrew-formulae</b></a> (Dec 11, 2026): Repo for Homebrew formulae
 
 
 
@@ -365,7 +365,7 @@ Here are some of the projects I've worked on. Note: all stats (stars, forks, dow
 <p style="font-size: 0.9em;">
 <b>Language:</b> Java &nbsp;|&nbsp; <b>Stars:</b> 58 &nbsp;|&nbsp; <b>Forks:</b> 12 &nbsp;|&nbsp; <b>Downloads:</b> 0
   <br>
-  <small><b>Created</b>: Jun 24, 2017 | <b>Updated</b>: Sep 27, 2026 | <b>Pushed</b>: Sep 27, 2026</small>
+  <small><b>Created</b>: Jun 24, 2017 | <b>Updated</b>: Sep 27, 2026 | <b>Pushed</b>: Dec 22, 2026</small>
 </p>
 
 
@@ -887,4 +887,4 @@ Here are some of the projects I've worked on. Note: all stats (stars, forks, dow
 
 
 ---
-<p align="right"><small><i>Generated on Mon, 21 Dec 2026 20:17:18 EST</p>
+<p align="right"><small><i>Generated on Mon, 21 Dec 2026 20:29:28 EST</p>
