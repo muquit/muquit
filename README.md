@@ -6,7 +6,7 @@
 Here are some of the projects I've worked on. Note: all stats (stars, forks, downloads) are fetched using github API at generation time and require periodic regeneration to stay current.
 
 **Number of repositories:** 61<br>
-**Generated on:** Sat, 26 Dec 2026 17:48:55 EST<br>
+**Generated on:** Sat, 26 Dec 2026 18:49:12 EST<br>
 **Generated with:** [github-profilegen-go](https://github.com/muquit/github-profilegen-go) v1.0.9
 
 
@@ -28,7 +28,7 @@ Here are some of the projects I've worked on. Note: all stats (stars, forks, dow
 <p>mailsend-go is a cross-platform  command line tool to send mail via SMTP protocol</p>
 
 <p style="font-size: 0.9em;">
-<b>Language:</b> Go &nbsp;|&nbsp; <b>Stars:</b> 198 &nbsp;|&nbsp; <b>Forks:</b> 20 &nbsp;|&nbsp; <b>Downloads:</b> 75,053
+<b>Language:</b> Go &nbsp;|&nbsp; <b>Stars:</b> 198 &nbsp;|&nbsp; <b>Forks:</b> 20 &nbsp;|&nbsp; <b>Downloads:</b> 75,057
   <br>
   <small><b>Created</b>: Aug 18, 2018 | <b>Updated</b>: Dec 25, 2026 | <b>Pushed</b>: Dec 11, 2026</small>
 </p>
@@ -280,7 +280,7 @@ Here are some of the projects I've worked on. Note: all stats (stars, forks, dow
 <p>A go program to cross compile go programs for various platforms with ease and also create releases to github</p>
 
 <p style="font-size: 0.9em;">
-<b>Language:</b> Go &nbsp;|&nbsp; <b>Stars:</b> 0 &nbsp;|&nbsp; <b>Forks:</b> 0 &nbsp;|&nbsp; <b>Downloads:</b> 183
+<b>Language:</b> Go &nbsp;|&nbsp; <b>Stars:</b> 0 &nbsp;|&nbsp; <b>Forks:</b> 0 &nbsp;|&nbsp; <b>Downloads:</b> 184
   <br>
   <small><b>Created</b>: Mar 26, 2025 | <b>Updated</b>: Aug 27, 2026 | <b>Pushed</b>: Aug 27, 2026</small>
 </p>
@@ -294,7 +294,7 @@ Here are some of the projects I've worked on. Note: all stats (stars, forks, dow
 <p>A simple multi-platform tool to generate clean, minimal GitHub profile README.md</p>
 
 <p style="font-size: 0.9em;">
-<b>Language:</b> Go &nbsp;|&nbsp; <b>Stars:</b> 0 &nbsp;|&nbsp; <b>Forks:</b> 0 &nbsp;|&nbsp; <b>Downloads:</b> 96
+<b>Language:</b> Go &nbsp;|&nbsp; <b>Stars:</b> 0 &nbsp;|&nbsp; <b>Forks:</b> 0 &nbsp;|&nbsp; <b>Downloads:</b> 97
   <br>
   <small><b>Created</b>: Apr 01, 2025 | <b>Updated</b>: Jul 29, 2026 | <b>Pushed</b>: Jul 29, 2026</small>
 </p>
@@ -616,7 +616,7 @@ Here are some of the projects I've worked on. Note: all stats (stars, forks, dow
 <p>Demo project for go-xbuild-go v1.0.5+ multi-binary builds with CLI and server examples</p>
 
 <p style="font-size: 0.9em;">
-<b>Language:</b> Go &nbsp;|&nbsp; <b>Stars:</b> 0 &nbsp;|&nbsp; <b>Forks:</b> 0 &nbsp;|&nbsp; <b>Downloads:</b> 57
+<b>Language:</b> Go &nbsp;|&nbsp; <b>Stars:</b> 0 &nbsp;|&nbsp; <b>Forks:</b> 0 &nbsp;|&nbsp; <b>Downloads:</b> 58
   <br>
   <small><b>Created</b>: Jun 22, 2025 | <b>Updated</b>: Jun 22, 2025 | <b>Pushed</b>: Jun 22, 2025</small>
 </p>
@@ -888,4 +888,4 @@ Here are some of the projects I've worked on. Note: all stats (stars, forks, dow
 
 
 ---
-<p align="right"><small><i>Generated on Sat, 26 Dec 2026 17:48:55 EST</p>
+<p align="right"><small><i>Generated on Sat, 26 Dec 2026 18:49:12 EST</p>
