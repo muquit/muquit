@@ -6,7 +6,7 @@
 Here are some of the projects I've worked on. Note: all stats (stars, forks, downloads) are fetched using github API at generation time and require periodic regeneration to stay current.
 
 **Number of repositories:** 61<br>
-**Generated on:** Sat, 26 Dec 2026 14:48:03 EST<br>
+**Generated on:** Sat, 26 Dec 2026 15:48:20 EST<br>
 **Generated with:** [github-profilegen-go](https://github.com/muquit/github-profilegen-go) v1.0.9
 
 
@@ -28,7 +28,7 @@ Here are some of the projects I've worked on. Note: all stats (stars, forks, dow
 <p>mailsend-go is a cross-platform  command line tool to send mail via SMTP protocol</p>
 
 <p style="font-size: 0.9em;">
-<b>Language:</b> Go &nbsp;|&nbsp; <b>Stars:</b> 198 &nbsp;|&nbsp; <b>Forks:</b> 20 &nbsp;|&nbsp; <b>Downloads:</b> 75,038
+<b>Language:</b> Go &nbsp;|&nbsp; <b>Stars:</b> 198 &nbsp;|&nbsp; <b>Forks:</b> 20 &nbsp;|&nbsp; <b>Downloads:</b> 75,045
   <br>
   <small><b>Created</b>: Aug 18, 2018 | <b>Updated</b>: Dec 25, 2026 | <b>Pushed</b>: Dec 11, 2026</small>
 </p>
@@ -42,7 +42,7 @@ Here are some of the projects I've worked on. Note: all stats (stars, forks, dow
 <p>A program to send mail via SMTP from command line</p>
 
 <p style="font-size: 0.9em;">
-<b>Language:</b> C &nbsp;|&nbsp; <b>Stars:</b> 303 &nbsp;|&nbsp; <b>Forks:</b> 69 &nbsp;|&nbsp; <b>Downloads:</b> 78,254
+<b>Language:</b> C &nbsp;|&nbsp; <b>Stars:</b> 303 &nbsp;|&nbsp; <b>Forks:</b> 69 &nbsp;|&nbsp; <b>Downloads:</b> 78,256
   <br>
   <small><b>Created</b>: Mar 23, 2001 | <b>Updated</b>: Nov 30, 2026 | <b>Pushed</b>: Nov 30, 2026</small>
 </p>
@@ -224,7 +224,7 @@ Here are some of the projects I've worked on. Note: all stats (stars, forks, dow
 <p>A cross-platform tool to test and verify SSL/TLS connections</p>
 
 <p style="font-size: 0.9em;">
-<b>Language:</b> Go &nbsp;|&nbsp; <b>Stars:</b> 0 &nbsp;|&nbsp; <b>Forks:</b> 1 &nbsp;|&nbsp; <b>Downloads:</b> 128
+<b>Language:</b> Go &nbsp;|&nbsp; <b>Stars:</b> 0 &nbsp;|&nbsp; <b>Forks:</b> 1 &nbsp;|&nbsp; <b>Downloads:</b> 133
   <br>
   <small><b>Created</b>: Sep 26, 2025 | <b>Updated</b>: Nov 01, 2026 | <b>Pushed</b>: Nov 01, 2026</small>
 </p>
@@ -888,4 +888,4 @@ Here are some of the projects I've worked on. Note: all stats (stars, forks, dow
 
 
 ---
-<p align="right"><small><i>Generated on Sat, 26 Dec 2026 14:48:03 EST</p>
+<p align="right"><small><i>Generated on Sat, 26 Dec 2026 15:48:20 EST</p>
