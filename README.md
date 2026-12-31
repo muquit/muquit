@@ -6,7 +6,7 @@
 Here are some of the projects I've worked on. Note: all stats (stars, forks, downloads) are fetched using github API at generation time and require periodic regeneration to stay current.
 
 **Number of repositories:** 61<br>
-**Generated on:** Thu, 31 Dec 2026 08:48:51 EST<br>
+**Generated on:** Thu, 31 Dec 2026 09:49:22 EST<br>
 **Generated with:** [github-profilegen-go](https://github.com/muquit/github-profilegen-go) v1.0.9
 
 
@@ -28,7 +28,7 @@ Here are some of the projects I've worked on. Note: all stats (stars, forks, dow
 <p>mailsend-go is a cross-platform  command line tool to send mail via SMTP protocol</p>
 
 <p style="font-size: 0.9em;">
-<b>Language:</b> Go &nbsp;|&nbsp; <b>Stars:</b> 199 &nbsp;|&nbsp; <b>Forks:</b> 21 &nbsp;|&nbsp; <b>Downloads:</b> 75,632 &nbsp;|&nbsp; <b>Clones/14d:</b> 134
+<b>Language:</b> Go &nbsp;|&nbsp; <b>Stars:</b> 199 &nbsp;|&nbsp; <b>Forks:</b> 21 &nbsp;|&nbsp; <b>Downloads:</b> 75,636 &nbsp;|&nbsp; <b>Clones/14d:</b> 134
   <br>
   <small><b>Created</b>: Aug 18, 2018 | <b>Updated</b>: Dec 28, 2026 | <b>Pushed</b>: Dec 31, 2026</small>
 </p>
@@ -42,7 +42,7 @@ Here are some of the projects I've worked on. Note: all stats (stars, forks, dow
 <p>A program to send mail via SMTP from command line</p>
 
 <p style="font-size: 0.9em;">
-<b>Language:</b> C &nbsp;|&nbsp; <b>Stars:</b> 303 &nbsp;|&nbsp; <b>Forks:</b> 69 &nbsp;|&nbsp; <b>Downloads:</b> 78,311 &nbsp;|&nbsp; <b>Clones/14d:</b> 123
+<b>Language:</b> C &nbsp;|&nbsp; <b>Stars:</b> 303 &nbsp;|&nbsp; <b>Forks:</b> 69 &nbsp;|&nbsp; <b>Downloads:</b> 78,312 &nbsp;|&nbsp; <b>Clones/14d:</b> 123
   <br>
   <small><b>Created</b>: Mar 23, 2001 | <b>Updated</b>: Nov 30, 2026 | <b>Pushed</b>: Nov 30, 2026</small>
 </p>
@@ -70,7 +70,7 @@ Here are some of the projects I've worked on. Note: all stats (stars, forks, dow
 <p>A bash script to find the iTerm2 tab running a Claude Code session on a Mac</p>
 
 <p style="font-size: 0.9em;">
-<b>Language:</b> Shell &nbsp;|&nbsp; <b>Stars:</b> 0 &nbsp;|&nbsp; <b>Forks:</b> 0 &nbsp;|&nbsp; <b>Clones/14d:</b> 11
+<b>Language:</b> Shell &nbsp;|&nbsp; <b>Stars:</b> 0 &nbsp;|&nbsp; <b>Forks:</b> 0 &nbsp;|&nbsp; <b>Clones/14d:</b> 10
   <br>
   <small><b>Created</b>: Nov 26, 2026 | <b>Updated</b>: Nov 26, 2026 | <b>Pushed</b>: Dec 02, 2026</small>
 </p>
@@ -252,7 +252,7 @@ Here are some of the projects I've worked on. Note: all stats (stars, forks, dow
 <p>Pronounceable password generator - Go library with CLI and WASM web GUI</p>
 
 <p style="font-size: 0.9em;">
-<b>Language:</b> Go &nbsp;|&nbsp; <b>Stars:</b> 0 &nbsp;|&nbsp; <b>Forks:</b> 0 &nbsp;|&nbsp; <b>Downloads:</b> 9 &nbsp;|&nbsp; <b>Clones/14d:</b> 14
+<b>Language:</b> Go &nbsp;|&nbsp; <b>Stars:</b> 0 &nbsp;|&nbsp; <b>Forks:</b> 0 &nbsp;|&nbsp; <b>Downloads:</b> 9 &nbsp;|&nbsp; <b>Clones/14d:</b> 17
   <br>
   <small><b>Created</b>: Nov 25, 2025 | <b>Updated</b>: Jun 04, 2026 | <b>Pushed</b>: Jun 04, 2026</small>
 </p>
@@ -322,7 +322,7 @@ Here are some of the projects I've worked on. Note: all stats (stars, forks, dow
 <p>A pure ruby library for the ncurses dialog program</p>
 
 <p style="font-size: 0.9em;">
-<b>Language:</b> Ruby &nbsp;|&nbsp; <b>Stars:</b> 25 &nbsp;|&nbsp; <b>Forks:</b> 8 &nbsp;|&nbsp; <b>Downloads:</b> 7 &nbsp;|&nbsp; <b>Clones/14d:</b> 42
+<b>Language:</b> Ruby &nbsp;|&nbsp; <b>Stars:</b> 25 &nbsp;|&nbsp; <b>Forks:</b> 8 &nbsp;|&nbsp; <b>Downloads:</b> 7 &nbsp;|&nbsp; <b>Clones/14d:</b> 37
   <br>
   <small><b>Created</b>: Apr 20, 2014 | <b>Updated</b>: Sep 30, 2026 | <b>Pushed</b>: Sep 30, 2026</small>
 </p>
@@ -888,4 +888,4 @@ Here are some of the projects I've worked on. Note: all stats (stars, forks, dow
 
 
 ---
-<p align="right"><small><i>Generated on Thu, 31 Dec 2026 08:48:51 EST</p>
+<p align="right"><small><i>Generated on Thu, 31 Dec 2026 09:49:22 EST</p>
