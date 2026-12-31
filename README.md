@@ -6,7 +6,7 @@
 Here are some of the projects I've worked on. Note: all stats (stars, forks, downloads) are fetched using github API at generation time and require periodic regeneration to stay current.
 
 **Number of repositories:** 61<br>
-**Generated on:** Thu, 31 Dec 2026 02:46:00 EST<br>
+**Generated on:** Thu, 31 Dec 2026 03:46:31 EST<br>
 **Generated with:** [github-profilegen-go](https://github.com/muquit/github-profilegen-go) v1.0.9
 
 
@@ -28,7 +28,7 @@ Here are some of the projects I've worked on. Note: all stats (stars, forks, dow
 <p>mailsend-go is a cross-platform  command line tool to send mail via SMTP protocol</p>
 
 <p style="font-size: 0.9em;">
-<b>Language:</b> Go &nbsp;|&nbsp; <b>Stars:</b> 199 &nbsp;|&nbsp; <b>Forks:</b> 21 &nbsp;|&nbsp; <b>Downloads:</b> 75,590 &nbsp;|&nbsp; <b>Clones/14d:</b> 137
+<b>Language:</b> Go &nbsp;|&nbsp; <b>Stars:</b> 199 &nbsp;|&nbsp; <b>Forks:</b> 21 &nbsp;|&nbsp; <b>Downloads:</b> 75,594 &nbsp;|&nbsp; <b>Clones/14d:</b> 134
   <br>
   <small><b>Created</b>: Aug 18, 2018 | <b>Updated</b>: Dec 28, 2026 | <b>Pushed</b>: Dec 31, 2026</small>
 </p>
@@ -42,7 +42,7 @@ Here are some of the projects I've worked on. Note: all stats (stars, forks, dow
 <p>A program to send mail via SMTP from command line</p>
 
 <p style="font-size: 0.9em;">
-<b>Language:</b> C &nbsp;|&nbsp; <b>Stars:</b> 303 &nbsp;|&nbsp; <b>Forks:</b> 69 &nbsp;|&nbsp; <b>Downloads:</b> 78,310 &nbsp;|&nbsp; <b>Clones/14d:</b> 120
+<b>Language:</b> C &nbsp;|&nbsp; <b>Stars:</b> 303 &nbsp;|&nbsp; <b>Forks:</b> 69 &nbsp;|&nbsp; <b>Downloads:</b> 78,310 &nbsp;|&nbsp; <b>Clones/14d:</b> 123
   <br>
   <small><b>Created</b>: Mar 23, 2001 | <b>Updated</b>: Nov 30, 2026 | <b>Pushed</b>: Nov 30, 2026</small>
 </p>
@@ -56,7 +56,7 @@ Here are some of the projects I've worked on. Note: all stats (stars, forks, dow
 <p>A bash script to show usage and other info in the Claude Code status line</p>
 
 <p style="font-size: 0.9em;">
-<b>Language:</b> Shell &nbsp;|&nbsp; <b>Stars:</b> 0 &nbsp;|&nbsp; <b>Forks:</b> 0 &nbsp;|&nbsp; <b>Downloads:</b> 0 &nbsp;|&nbsp; <b>Clones/14d:</b> 8
+<b>Language:</b> Shell &nbsp;|&nbsp; <b>Stars:</b> 0 &nbsp;|&nbsp; <b>Forks:</b> 0 &nbsp;|&nbsp; <b>Downloads:</b> 0 &nbsp;|&nbsp; <b>Clones/14d:</b> 7
   <br>
   <small><b>Created</b>: Nov 24, 2026 | <b>Updated</b>: Nov 25, 2026 | <b>Pushed</b>: Nov 26, 2026</small>
 </p>
@@ -84,7 +84,7 @@ Here are some of the projects I've worked on. Note: all stats (stars, forks, dow
 <p>A cross-platform CLI for wrapping  photo-realistic frames around iPhone screenshots</p>
 
 <p style="font-size: 0.9em;">
-<b>Language:</b> Go &nbsp;|&nbsp; <b>Stars:</b> 0 &nbsp;|&nbsp; <b>Forks:</b> 0 &nbsp;|&nbsp; <b>Downloads:</b> 12 &nbsp;|&nbsp; <b>Clones/14d:</b> 11
+<b>Language:</b> Go &nbsp;|&nbsp; <b>Stars:</b> 0 &nbsp;|&nbsp; <b>Forks:</b> 0 &nbsp;|&nbsp; <b>Downloads:</b> 12 &nbsp;|&nbsp; <b>Clones/14d:</b> 10
   <br>
   <small><b>Created</b>: Aug 23, 2026 | <b>Updated</b>: Aug 24, 2026 | <b>Pushed</b>: Aug 24, 2026</small>
 </p>
@@ -98,7 +98,7 @@ Here are some of the projects I've worked on. Note: all stats (stars, forks, dow
 <p>Notes on setting up Windows 11 for Unix/Linux/macOS users</p>
 
 <p style="font-size: 0.9em;">
-<b>Language:</b> Makefile &nbsp;|&nbsp; <b>Stars:</b> 1 &nbsp;|&nbsp; <b>Forks:</b> 0 &nbsp;|&nbsp; <b>Downloads:</b> 0 &nbsp;|&nbsp; <b>Clones/14d:</b> 10
+<b>Language:</b> Makefile &nbsp;|&nbsp; <b>Stars:</b> 1 &nbsp;|&nbsp; <b>Forks:</b> 0 &nbsp;|&nbsp; <b>Downloads:</b> 0 &nbsp;|&nbsp; <b>Clones/14d:</b> 8
   <br>
   <small><b>Created</b>: Sep 02, 2026 | <b>Updated</b>: Nov 27, 2026 | <b>Pushed</b>: Sep 03, 2026</small>
 </p>
@@ -112,7 +112,7 @@ Here are some of the projects I've worked on. Note: all stats (stars, forks, dow
 <p>Cross-platform CLI so you never have to depend on a single 2FA app or device</p>
 
 <p style="font-size: 0.9em;">
-<b>Language:</b> Go &nbsp;|&nbsp; <b>Stars:</b> 0 &nbsp;|&nbsp; <b>Forks:</b> 1 &nbsp;|&nbsp; <b>Downloads:</b> 9 &nbsp;|&nbsp; <b>Clones/14d:</b> 16
+<b>Language:</b> Go &nbsp;|&nbsp; <b>Stars:</b> 0 &nbsp;|&nbsp; <b>Forks:</b> 1 &nbsp;|&nbsp; <b>Downloads:</b> 9 &nbsp;|&nbsp; <b>Clones/14d:</b> 11
   <br>
   <small><b>Created</b>: Aug 28, 2026 | <b>Updated</b>: Oct 09, 2026 | <b>Pushed</b>: Oct 09, 2026</small>
 </p>
@@ -126,7 +126,7 @@ Here are some of the projects I've worked on. Note: all stats (stars, forks, dow
 <p>A cross-platform tool (CLI and Web) to check if a TLS server supports post-quantum key exchange</p>
 
 <p style="font-size: 0.9em;">
-<b>Language:</b> Go &nbsp;|&nbsp; <b>Stars:</b> 0 &nbsp;|&nbsp; <b>Forks:</b> 0 &nbsp;|&nbsp; <b>Downloads:</b> 6 &nbsp;|&nbsp; <b>Clones/14d:</b> 52
+<b>Language:</b> Go &nbsp;|&nbsp; <b>Stars:</b> 0 &nbsp;|&nbsp; <b>Forks:</b> 0 &nbsp;|&nbsp; <b>Downloads:</b> 6 &nbsp;|&nbsp; <b>Clones/14d:</b> 14
   <br>
   <small><b>Created</b>: Dec 07, 2026 | <b>Updated</b>: Dec 15, 2026 | <b>Pushed</b>: Dec 15, 2026</small>
 </p>
@@ -140,7 +140,7 @@ Here are some of the projects I've worked on. Note: all stats (stars, forks, dow
 <p>A cross-platform command-line web server to browse Markdown files as HTML with auto refresh</p>
 
 <p style="font-size: 0.9em;">
-<b>Language:</b> Go &nbsp;|&nbsp; <b>Stars:</b> 4 &nbsp;|&nbsp; <b>Forks:</b> 1 &nbsp;|&nbsp; <b>Downloads:</b> 168 &nbsp;|&nbsp; <b>Clones/14d:</b> 69
+<b>Language:</b> Go &nbsp;|&nbsp; <b>Stars:</b> 4 &nbsp;|&nbsp; <b>Forks:</b> 1 &nbsp;|&nbsp; <b>Downloads:</b> 168 &nbsp;|&nbsp; <b>Clones/14d:</b> 72
   <br>
   <small><b>Created</b>: Jun 17, 2026 | <b>Updated</b>: Dec 24, 2026 | <b>Pushed</b>: Dec 20, 2026</small>
 </p>
@@ -154,7 +154,7 @@ Here are some of the projects I've worked on. Note: all stats (stars, forks, dow
 <p>A simple tool to display download counts for GitHub release assets</p>
 
 <p style="font-size: 0.9em;">
-<b>Language:</b> Go &nbsp;|&nbsp; <b>Stars:</b> 0 &nbsp;|&nbsp; <b>Forks:</b> 1 &nbsp;|&nbsp; <b>Downloads:</b> 54 &nbsp;|&nbsp; <b>Clones/14d:</b> 20
+<b>Language:</b> Go &nbsp;|&nbsp; <b>Stars:</b> 0 &nbsp;|&nbsp; <b>Forks:</b> 1 &nbsp;|&nbsp; <b>Downloads:</b> 54 &nbsp;|&nbsp; <b>Clones/14d:</b> 16
   <br>
   <small><b>Created</b>: Mar 22, 2025 | <b>Updated</b>: Mar 28, 2025 | <b>Pushed</b>: Dec 13, 2026</small>
 </p>
@@ -168,7 +168,7 @@ Here are some of the projects I've worked on. Note: all stats (stars, forks, dow
 <p>A native macOS menu bar app that shows connection status by periodically pinging configured IP addresses or hostnames</p>
 
 <p style="font-size: 0.9em;">
-<b>Language:</b> Swift &nbsp;|&nbsp; <b>Stars:</b> 0 &nbsp;|&nbsp; <b>Forks:</b> 0 &nbsp;|&nbsp; <b>Downloads:</b> 7 &nbsp;|&nbsp; <b>Clones/14d:</b> 7
+<b>Language:</b> Swift &nbsp;|&nbsp; <b>Stars:</b> 0 &nbsp;|&nbsp; <b>Forks:</b> 0 &nbsp;|&nbsp; <b>Downloads:</b> 7 &nbsp;|&nbsp; <b>Clones/14d:</b> 9
   <br>
   <small><b>Created</b>: Nov 20, 2025 | <b>Updated</b>: Jul 17, 2026 | <b>Pushed</b>: Jul 17, 2026</small>
 </p>
@@ -224,7 +224,7 @@ Here are some of the projects I've worked on. Note: all stats (stars, forks, dow
 <p>A cross-platform tool to test and verify SSL/TLS connections</p>
 
 <p style="font-size: 0.9em;">
-<b>Language:</b> Go &nbsp;|&nbsp; <b>Stars:</b> 0 &nbsp;|&nbsp; <b>Forks:</b> 1 &nbsp;|&nbsp; <b>Downloads:</b> 133 &nbsp;|&nbsp; <b>Clones/14d:</b> 10
+<b>Language:</b> Go &nbsp;|&nbsp; <b>Stars:</b> 0 &nbsp;|&nbsp; <b>Forks:</b> 1 &nbsp;|&nbsp; <b>Downloads:</b> 133 &nbsp;|&nbsp; <b>Clones/14d:</b> 11
   <br>
   <small><b>Created</b>: Sep 26, 2025 | <b>Updated</b>: Nov 01, 2026 | <b>Pushed</b>: Nov 01, 2026</small>
 </p>
@@ -238,7 +238,7 @@ Here are some of the projects I've worked on. Note: all stats (stars, forks, dow
 <p>Pronounceable password generator - Java library with CLI and Swing GUI</p>
 
 <p style="font-size: 0.9em;">
-<b>Language:</b> Java &nbsp;|&nbsp; <b>Stars:</b> 0 &nbsp;|&nbsp; <b>Forks:</b> 1 &nbsp;|&nbsp; <b>Downloads:</b> 3 &nbsp;|&nbsp; <b>Clones/14d:</b> 7
+<b>Language:</b> Java &nbsp;|&nbsp; <b>Stars:</b> 0 &nbsp;|&nbsp; <b>Forks:</b> 1 &nbsp;|&nbsp; <b>Downloads:</b> 3 &nbsp;|&nbsp; <b>Clones/14d:</b> 8
   <br>
   <small><b>Created</b>: Oct 19, 2025 | <b>Updated</b>: Jun 02, 2026 | <b>Pushed</b>: Jun 02, 2026</small>
 </p>
@@ -364,7 +364,7 @@ Here are some of the projects I've worked on. Note: all stats (stars, forks, dow
 <p>libsodium-jna is a java library that binds to libsodium C crypto APIs with Java Native Access (JNA)</p>
 
 <p style="font-size: 0.9em;">
-<b>Language:</b> Java &nbsp;|&nbsp; <b>Stars:</b> 58 &nbsp;|&nbsp; <b>Forks:</b> 12 &nbsp;|&nbsp; <b>Downloads:</b> 0 &nbsp;|&nbsp; <b>Clones/14d:</b> 81
+<b>Language:</b> Java &nbsp;|&nbsp; <b>Stars:</b> 58 &nbsp;|&nbsp; <b>Forks:</b> 12 &nbsp;|&nbsp; <b>Downloads:</b> 0 &nbsp;|&nbsp; <b>Clones/14d:</b> 92
   <br>
   <small><b>Created</b>: Jun 24, 2017 | <b>Updated</b>: Sep 27, 2026 | <b>Pushed</b>: Dec 22, 2026</small>
 </p>
@@ -378,7 +378,7 @@ Here are some of the projects I've worked on. Note: all stats (stars, forks, dow
 <p>C implementation of Rob Napier's RNCryptor data format specification </p>
 
 <p style="font-size: 0.9em;">
-<b>Language:</b> N/A &nbsp;|&nbsp; <b>Stars:</b> 0 &nbsp;|&nbsp; <b>Forks:</b> 0 &nbsp;|&nbsp; <b>Clones/14d:</b> 10
+<b>Language:</b> N/A &nbsp;|&nbsp; <b>Stars:</b> 0 &nbsp;|&nbsp; <b>Forks:</b> 0 &nbsp;|&nbsp; <b>Clones/14d:</b> 8
   <br>
   <small><b>Created</b>: Mar 06, 2026 | <b>Updated</b>: Mar 07, 2026 | <b>Pushed</b>: Mar 07, 2026</small>
 </p>
@@ -392,7 +392,7 @@ Here are some of the projects I've worked on. Note: all stats (stars, forks, dow
 <p>A multi-platform tool to generate Table of Contents for Markdown files and more</p>
 
 <p style="font-size: 0.9em;">
-<b>Language:</b> Go &nbsp;|&nbsp; <b>Stars:</b> 0 &nbsp;|&nbsp; <b>Forks:</b> 0 &nbsp;|&nbsp; <b>Downloads:</b> 23 &nbsp;|&nbsp; <b>Clones/14d:</b> 10
+<b>Language:</b> Go &nbsp;|&nbsp; <b>Stars:</b> 0 &nbsp;|&nbsp; <b>Forks:</b> 0 &nbsp;|&nbsp; <b>Downloads:</b> 23 &nbsp;|&nbsp; <b>Clones/14d:</b> 9
   <br>
   <small><b>Created</b>: Mar 29, 2025 | <b>Updated</b>: Aug 13, 2026 | <b>Pushed</b>: Aug 13, 2026</small>
 </p>
@@ -406,7 +406,7 @@ Here are some of the projects I've worked on. Note: all stats (stars, forks, dow
 <p>A simple-dimple key value store for ruby.</p>
 
 <p style="font-size: 0.9em;">
-<b>Language:</b> Ruby &nbsp;|&nbsp; <b>Stars:</b> 0 &nbsp;|&nbsp; <b>Forks:</b> 0 &nbsp;|&nbsp; <b>Downloads:</b> 9 &nbsp;|&nbsp; <b>Clones/14d:</b> 3 &nbsp;|&nbsp; <i>(🍴 Forked)</i>
+<b>Language:</b> Ruby &nbsp;|&nbsp; <b>Stars:</b> 0 &nbsp;|&nbsp; <b>Forks:</b> 0 &nbsp;|&nbsp; <b>Downloads:</b> 9 &nbsp;|&nbsp; <b>Clones/14d:</b> 4 &nbsp;|&nbsp; <i>(🍴 Forked)</i>
   <br>
   <small><b>Created</b>: May 11, 2023 | <b>Updated</b>: Oct 12, 2025 | <b>Pushed</b>: Oct 12, 2025</small>
 </p>
@@ -420,7 +420,7 @@ Here are some of the projects I've worked on. Note: all stats (stars, forks, dow
 <p>A command line tool to identify a pixel color of an X Window System screen</p>
 
 <p style="font-size: 0.9em;">
-<b>Language:</b> C &nbsp;|&nbsp; <b>Stars:</b> 90 &nbsp;|&nbsp; <b>Forks:</b> 8 &nbsp;|&nbsp; <b>Downloads:</b> 155 &nbsp;|&nbsp; <b>Clones/14d:</b> 44
+<b>Language:</b> C &nbsp;|&nbsp; <b>Stars:</b> 90 &nbsp;|&nbsp; <b>Forks:</b> 8 &nbsp;|&nbsp; <b>Downloads:</b> 155 &nbsp;|&nbsp; <b>Clones/14d:</b> 40
   <br>
   <small><b>Created</b>: Apr 11, 2018 | <b>Updated</b>: Dec 09, 2026 | <b>Pushed</b>: Sep 06, 2025</small>
 </p>
@@ -434,7 +434,7 @@ Here are some of the projects I've worked on. Note: all stats (stars, forks, dow
 <p>A command line tool for Microsoft Windows to move mouse to any corner when the system is idle for x seconds</p>
 
 <p style="font-size: 0.9em;">
-<b>Language:</b> Go &nbsp;|&nbsp; <b>Stars:</b> 0 &nbsp;|&nbsp; <b>Forks:</b> 0 &nbsp;|&nbsp; <b>Downloads:</b> 282 &nbsp;|&nbsp; <b>Clones/14d:</b> 6
+<b>Language:</b> Go &nbsp;|&nbsp; <b>Stars:</b> 0 &nbsp;|&nbsp; <b>Forks:</b> 0 &nbsp;|&nbsp; <b>Downloads:</b> 282 &nbsp;|&nbsp; <b>Clones/14d:</b> 7
   <br>
   <small><b>Created</b>: Apr 02, 2025 | <b>Updated</b>: Apr 02, 2025 | <b>Pushed</b>: Apr 02, 2025</small>
 </p>
@@ -462,7 +462,7 @@ Here are some of the projects I've worked on. Note: all stats (stars, forks, dow
 <p>Fix for Cubic (Custom Ubuntu ISO Creator) for Latest Ubuntu Server ISOs (Feb-27-2025)</p>
 
 <p style="font-size: 0.9em;">
-<b>Language:</b> Python &nbsp;|&nbsp; <b>Stars:</b> 13 &nbsp;|&nbsp; <b>Forks:</b> 1 &nbsp;|&nbsp; <b>Downloads:</b> 433 &nbsp;|&nbsp; <b>Clones/14d:</b> 10
+<b>Language:</b> Python &nbsp;|&nbsp; <b>Stars:</b> 13 &nbsp;|&nbsp; <b>Forks:</b> 1 &nbsp;|&nbsp; <b>Downloads:</b> 433 &nbsp;|&nbsp; <b>Clones/14d:</b> 9
   <br>
   <small><b>Created</b>: Feb 28, 2025 | <b>Updated</b>: Feb 28, 2026 | <b>Pushed</b>: May 12, 2025</small>
 </p>
@@ -476,7 +476,7 @@ Here are some of the projects I've worked on. Note: all stats (stars, forks, dow
 <p>The Microsoft community Windows Package Manager manifest repository</p>
 
 <p style="font-size: 0.9em;">
-<b>Language:</b> N/A &nbsp;|&nbsp; <b>Stars:</b> 0 &nbsp;|&nbsp; <b>Forks:</b> 0 &nbsp;|&nbsp; <b>Clones/14d:</b> 8,684 &nbsp;|&nbsp; <i>(🍴 Forked)</i>
+<b>Language:</b> N/A &nbsp;|&nbsp; <b>Stars:</b> 0 &nbsp;|&nbsp; <b>Forks:</b> 0 &nbsp;|&nbsp; <b>Clones/14d:</b> 8,977 &nbsp;|&nbsp; <i>(🍴 Forked)</i>
   <br>
   <small><b>Created</b>: Oct 01, 2026 | <b>Updated</b>: Oct 28, 2026 | <b>Pushed</b>: Dec 26, 2026</small>
 </p>
@@ -518,7 +518,7 @@ Here are some of the projects I've worked on. Note: all stats (stars, forks, dow
 <p>A Go package concerning quoted-printable encoding.</p>
 
 <p style="font-size: 0.9em;">
-<b>Language:</b> Go &nbsp;|&nbsp; <b>Stars:</b> 0 &nbsp;|&nbsp; <b>Forks:</b> 0 &nbsp;|&nbsp; <b>Clones/14d:</b> 5 &nbsp;|&nbsp; <i>(🍴 Forked)</i>
+<b>Language:</b> Go &nbsp;|&nbsp; <b>Stars:</b> 0 &nbsp;|&nbsp; <b>Forks:</b> 0 &nbsp;|&nbsp; <b>Clones/14d:</b> 4 &nbsp;|&nbsp; <i>(🍴 Forked)</i>
   <br>
   <small><b>Created</b>: Feb 04, 2025 | <b>Updated</b>: Sep 29, 2026 | <b>Pushed</b>: Sep 29, 2026</small>
 </p>
@@ -532,7 +532,7 @@ Here are some of the projects I've worked on. Note: all stats (stars, forks, dow
 <p>A minimal example showing how to use the gomail library</p>
 
 <p style="font-size: 0.9em;">
-<b>Language:</b> Makefile &nbsp;|&nbsp; <b>Stars:</b> 0 &nbsp;|&nbsp; <b>Forks:</b> 0 &nbsp;|&nbsp; <b>Clones/14d:</b> 4
+<b>Language:</b> Makefile &nbsp;|&nbsp; <b>Stars:</b> 0 &nbsp;|&nbsp; <b>Forks:</b> 0 &nbsp;|&nbsp; <b>Clones/14d:</b> 5
   <br>
   <small><b>Created</b>: May 06, 2026 | <b>Updated</b>: May 06, 2026 | <b>Pushed</b>: May 06, 2026</small>
 </p>
@@ -560,7 +560,7 @@ Here are some of the projects I've worked on. Note: all stats (stars, forks, dow
 <p>applehealth2csv is a multi platform command line tool to convert Apple Watch health data to CSV or JSON files</p>
 
 <p style="font-size: 0.9em;">
-<b>Language:</b> Go &nbsp;|&nbsp; <b>Stars:</b> 31 &nbsp;|&nbsp; <b>Forks:</b> 3 &nbsp;|&nbsp; <b>Downloads:</b> 412 &nbsp;|&nbsp; <b>Clones/14d:</b> 44
+<b>Language:</b> Go &nbsp;|&nbsp; <b>Stars:</b> 31 &nbsp;|&nbsp; <b>Forks:</b> 3 &nbsp;|&nbsp; <b>Downloads:</b> 412 &nbsp;|&nbsp; <b>Clones/14d:</b> 43
   <br>
   <small><b>Created</b>: Feb 07, 2021 | <b>Updated</b>: Dec 02, 2026 | <b>Pushed</b>: Apr 15, 2026</small>
 </p>
@@ -602,7 +602,7 @@ Here are some of the projects I've worked on. Note: all stats (stars, forks, dow
 <p>hexadecimal or octal data dumper</p>
 
 <p style="font-size: 0.9em;">
-<b>Language:</b> C &nbsp;|&nbsp; <b>Stars:</b> 0 &nbsp;|&nbsp; <b>Forks:</b> 0 &nbsp;|&nbsp; <b>Downloads:</b> 35 &nbsp;|&nbsp; <b>Clones/14d:</b> 8
+<b>Language:</b> C &nbsp;|&nbsp; <b>Stars:</b> 0 &nbsp;|&nbsp; <b>Forks:</b> 0 &nbsp;|&nbsp; <b>Downloads:</b> 35 &nbsp;|&nbsp; <b>Clones/14d:</b> 7
   <br>
   <small><b>Created</b>: Jan 04, 2014 | <b>Updated</b>: Sep 18, 2025 | <b>Pushed</b>: Sep 18, 2025</small>
 </p>
@@ -658,7 +658,7 @@ Here are some of the projects I've worked on. Note: all stats (stars, forks, dow
 <p>Cross compile Go projects without the complexity of GoReleaser</p>
 
 <p style="font-size: 0.9em;">
-<b>Language:</b> Shell &nbsp;|&nbsp; <b>Stars:</b> 1 &nbsp;|&nbsp; <b>Forks:</b> 0 &nbsp;|&nbsp; <b>Clones/14d:</b> 5
+<b>Language:</b> Shell &nbsp;|&nbsp; <b>Stars:</b> 1 &nbsp;|&nbsp; <b>Forks:</b> 0 &nbsp;|&nbsp; <b>Clones/14d:</b> 4
   <br>
   <small><b>Created</b>: Feb 17, 2025 | <b>Updated</b>: Apr 01, 2026 | <b>Pushed</b>: Apr 10, 2025</small>
 </p>
@@ -728,7 +728,7 @@ Here are some of the projects I've worked on. Note: all stats (stars, forks, dow
 <p>Decrypt Metamask's vault file</p>
 
 <p style="font-size: 0.9em;">
-<b>Language:</b> Ruby &nbsp;|&nbsp; <b>Stars:</b> 1 &nbsp;|&nbsp; <b>Forks:</b> 0 &nbsp;|&nbsp; <b>Clones/14d:</b> 5
+<b>Language:</b> Ruby &nbsp;|&nbsp; <b>Stars:</b> 1 &nbsp;|&nbsp; <b>Forks:</b> 0 &nbsp;|&nbsp; <b>Clones/14d:</b> 7
   <br>
   <small><b>Created</b>: Jan 29, 2022 | <b>Updated</b>: Jan 09, 2023 | <b>Pushed</b>: Feb 08, 2022</small>
 </p>
@@ -868,7 +868,7 @@ Here are some of the projects I've worked on. Note: all stats (stars, forks, dow
 <p>Demonstrates how to use OAuth protocol from a GWT application</p>
 
 <p style="font-size: 0.9em;">
-<b>Language:</b> Java &nbsp;|&nbsp; <b>Stars:</b> 11 &nbsp;|&nbsp; <b>Forks:</b> 2 &nbsp;|&nbsp; <b>Downloads:</b> 0 &nbsp;|&nbsp; <b>Clones/14d:</b> 14
+<b>Language:</b> Java &nbsp;|&nbsp; <b>Stars:</b> 11 &nbsp;|&nbsp; <b>Forks:</b> 2 &nbsp;|&nbsp; <b>Downloads:</b> 0 &nbsp;|&nbsp; <b>Clones/14d:</b> 16
   <br>
   <small><b>Created</b>: Jun 08, 2014 | <b>Updated</b>: Jan 03, 2024 | <b>Pushed</b>: Jul 13, 2014</small>
 </p>
@@ -888,4 +888,4 @@ Here are some of the projects I've worked on. Note: all stats (stars, forks, dow
 
 
 ---
-<p align="right"><small><i>Generated on Thu, 31 Dec 2026 02:46:00 EST</p>
+<p align="right"><small><i>Generated on Thu, 31 Dec 2026 03:46:31 EST</p>
